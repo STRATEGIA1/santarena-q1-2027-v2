@@ -1,4 +1,6 @@
 
+#guiones .card{max-width:none}
+.etapa{background:var(--accent);color:#fff;border-radius:14px;padding:20px 24px;margin:44px 0 20px;scroll-margin-top:120px}.etapa h2{color:#fff;margin:0;font-size:30px}.etapa p{color:#fff;margin:6px 0 0}
 .historia{grid-column:1/-1;margin:26px 0 0;padding-top:24px;border-top:2px solid var(--accent)}.historia:first-child{border:0;padding-top:0;margin-top:0}.historia h3{font-size:27px;margin:0}.historia p{margin:6px 0 0;max-width:78ch}
 .directo{border-left:3px solid var(--accent);padding-left:14px;font-weight:600}.directo span{display:block;font-size:13px;font-weight:400;color:#4e625e}
 .nota{font-size:14px;color:#6b4a1c;background:#faf5ec;border-radius:7px;padding:9px 12px}
